@@ -110,11 +110,40 @@
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
+
+    .cards div {
+        grid-template-areas:
+            "img title"
+            "img description"
+            "img address"
+            "img button";
+        gap: 10px;
+        align-items: center;
+    }
+
+    .cards div figure {
+        width: 300px;
+    }
+
+    .cards div figure img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .cards div figure img:hover {
+        box-shadow: 0 0 50px #333;
+    }
 }
 
 @media only screen and (min-width: 64rem) {
     .company-grid {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
     }
 }

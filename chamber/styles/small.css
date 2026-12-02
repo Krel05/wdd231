@@ -478,3 +478,67 @@ footer section {
 .moreInfo span {
     font-weight: 700;
 }
+
+.cards {
+    padding: 0.5rem;
+}
+
+.cards div {
+    width: 100%;
+    border: 1px solid #333;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-radius: 5px;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-areas:
+        "img"
+        "title"
+        "description"
+        "address"
+        "button";
+}
+
+.cards div figure {
+    grid-area: img;
+    width: 100%;
+    height: auto;
+}
+
+.cards div figure img {
+    width: 100%;
+    height: auto;
+}
+
+.cards div h2 {
+    grid-area: title;
+    text-align: center;
+    padding-left: 0;
+}
+
+.cards div address {
+    grid-area: address;
+}
+
+.cards div p {
+    grid-area: description;
+}
+
+.cards div button {
+    grid-area: button;
+    width: 120px;
+    height: 40px;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    margin: 0.5rem;
+    transform: translate(-50%, -50%);
+    border: none;
+    background-color: var(--primary-color);
+    color: #eee;
+}
+
+.lastVisit {
+    padding: 1rem;
+}
