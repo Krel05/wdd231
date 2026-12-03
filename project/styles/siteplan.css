@@ -1,0 +1,47 @@
+:root {
+    --primary-color: #faf179;
+    --secondary-color: #7ef172;
+    --background-color: #9bdacc;
+    --heading-font: "Oswald", sans-serif;
+    --body-font: "Roboto", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+}
+
+body {
+    font-family: var(--body-font);
+}
+
+.colors {
+    background-color: #333;
+    display: flex;
+    justify-content: space-around;
+}
+
+.colors h2 {
+    color: #eee;
+}
+
+.primary-color-light {
+    background-color: var(--primary-color);
+}
+
+.secondary-color-light {
+    background-color: var(--secondary-color);
+}
+
+.background {
+    background-color: var(--background-color);
+}
+
+.typo-heading {
+    font-family: var(--heading-font);
+}
+
+.typo-body {
+    font-family: var(--body-font);
+}
