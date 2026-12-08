@@ -1,0 +1,85 @@
+:root {
+    --primary-color: #faf179;
+    --secondary-color: #7ef172;
+    --background-color: #9bdacc;
+    --heading-font: "Oswald", sans-serif;
+    --body-font: "Roboto", sans-serif;
+}
+
+* {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+}
+
+body {
+    font-family: var(--body-font);
+}
+
+header,
+nav,
+footer {
+    background-color: var(--background-color);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+header span {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 8px;
+}
+
+.hamburger {
+    border: none;
+    background-color: var(--background-color);
+    font-size: 2rem;
+}
+
+.hamburger::before {
+    content: "\2630";
+}
+
+.hamburger.show::before {
+    content: "\00D7";
+}
+
+nav {
+    display: none;
+}
+
+nav.show {
+    display: block;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+nav.show a {
+    text-decoration: none;
+    color: #000;
+}
+
+nav.show a.home::before {
+    content: "\2666"
+}
+
+nav.show li:hover {
+    background-color: var(--secondary-color);
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="120" height="120" role="img" aria-label="Chef Hat and Utensils Logo">
+  <!-- Crossed Spoon (Top-Right to Bottom-Left) -->
+  <g transform="rotate(36 256 256)" fill="#faf179">
+    <!-- Spoon Bowl -->
+    <ellipse cx="256" cy="115" rx="48" ry="78" />
+    <!-- Spoon Handle -->
+    <rect x="240" y="185" width="32" height="285" rx="16" />
+  </g>
+
+  <!-- Crossed Fork (Top-Left to Bottom-Right) -->
+  <g transform="rotate(-36 256 256)" fill="#faf179">
+    <!-- Fork Tines -->
+    <rect x="218" y="45" width="11" height="85" rx="5.5" />
+    <rect x="240" y="45" width="11" height="85" rx="5.5" />
+    <rect x="261" y="45" width="11" height="85" rx="5.5" />
+    <rect x="283" y="45" width="11" height="85" rx="5.5" />
+    <!-- Fork Base / Neck -->
+    <path d="M218,118 h76 v22 c0,20 -16,34 -38,34 s-38,-14 -38,-34 z" />
+    <!-- Fork Handle -->
+    <rect x="240" y="168" width="32" height="302" rx="16" />
+  </g>
+
+  <!-- Chef Hat (White with Forest Green Outline) -->
+  <g stroke="#7ef172" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Hat Poof -->
+    <path fill="#ffffff" d="
+      M 178,318
+      C 122,315 104,242 152,208
+      C 146,162 192,135 224,158
+      C 242,126 298,126 314,162
+      C 356,146 396,184 378,224
+      C 414,254 394,316 336,318
+      Z" />
+
+    <!-- Hat Band -->
+    <path fill="#ffffff" d="M 178,318 Q 256,304 336,318 L 328,376 Q 256,362 186,376 Z" />
+  </g>
+
+  <!-- Three Green Vertical Pleats on Hat -->
+  <g fill="#7ef172">
+    <rect x="204" y="232" width="14" height="54" rx="7" transform="rotate(-10 211 259)" />
+    <rect x="249" y="226" width="14" height="56" rx="7" />
+    <rect x="294" y="232" width="14" height="54" rx="7" transform="rotate(10 301 259)" />
+  </g>
+</svg>
