@@ -18,6 +18,7 @@
     <!--Tags for scripts-->
     <script defer src="scripts/date.js"></script>
     <script defer src="scripts/nav.js"></script>
+    <script type="module" src="scripts/random-meals.js"></script>
 
 
     <!--Tags for Open Graph-->
@@ -55,6 +56,18 @@
 
 <main>
     <h1>Home</h1>
+    <section class="hero">
+        <picture>
+            <source media="(min-width: 38rem)" srcset="images/hero-large.webp" width="1200" height="800">
+            <img src="images/hero-small.webp" alt="Hero image small" width="400" height="1000">
+        </picture>
+        <h2>Welcome to Carel's Meal Planner</h2>
+        <button><a href="catalog.html">Quick Recipe!</a></button>
+    </section>
+    <section id="meals" class="meals">
+        <h2>Recommended Meals</h2>
+    </section>
+    <dialog id="fullDetails"></dialog>
 </main>
 
 <footer>
