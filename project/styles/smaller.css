@@ -84,3 +84,253 @@ nav.show a.home::before {
 nav.show li:hover {
     background-color: var(--secondary-color);
 }
+
+/*Styles for the hero image, h2 an button of index.html*/
+.hero {
+    width: 100%;
+    position: relative;
+}
+
+.hero picture img {
+    width: 100%;
+    height: auto;
+}
+
+.hero h2 {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    background-color: var(--primary-color);
+}
+
+.hero button {
+    position: absolute;
+    top: 42.5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 30%;
+    height: 32px;
+    text-align: center;
+    background-color: var(--secondary-color);
+    border: none;
+    box-shadow: 2px 2px 5px 5px #000;
+}
+
+.hero button a {
+    text-decoration: none;
+    color: #000;
+}
+
+/*Styles for random meals in index.html*/
+.meals {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.meals h2 {
+    background-color: var(--secondary-color);
+    width: 100%;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.meals div {
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    width: 90%;
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.meals div img {
+    width: 150px;
+    height: auto;
+    border: 3px solid #ddd;
+}
+
+.meals div p {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.meals div button {
+    width: 120px;
+    height: 40px;
+}
+
+/*Dialog style in index.html and catalog.html*/
+.fullDetails {
+    margin: auto;
+    padding: 1rem;
+}
+
+.fullDetails h3 {
+    text-align: center;
+}
+
+.fullDetails p {
+    padding: 0.25rem;
+}
+
+.fullDetails a {
+    display: block;
+    text-align: center;
+    padding: 1rem;
+}
+
+.fullDetails button {
+    width: 120px;
+    height: 40px;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%, 0);
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 8px;
+}
+
+.filters label {
+    grid-column: span 3;
+    width: 100%;
+    margin-left: 1rem;
+    height: 36px;
+    margin-bottom: 1rem;
+}
+
+.filters select {
+    width: 100%;
+    height: 36px;
+    margin-bottom: 1rem;
+}
+
+.filters button:first-of-type {
+    grid-column: span 3;
+    background-color: var(--primary-color);
+}
+
+.filters button {
+    grid-column: span 2;
+    background-color: var(--secondary-color);
+    border: 1px solid #ccc;
+    height: 36px;
+    width: 80%;
+    margin-left: 1rem;
+}
+
+.filters button:hover {
+    background-color: var(--primary-color);
+}
+
+.filters button.active {
+    background-color: var(--background-color);
+}
+
+/*Style for form in recommend.html*/
+.form {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.form label {
+    padding-left: 0.5rem;
+}
+
+.form input {
+    display: block;
+    height: 44px;
+    width: 90%;
+    max-width: 300px;
+    margin-top: 0.25rem;
+    margin-left: 0.5rem;
+    margin-bottom: 0.7rem;
+    background-color: #ddd;
+    border: none;
+    padding-left: 0.25rem;
+}
+
+.form input[type="text"]:focus,
+.form input[type="email"]:focus,
+.form textarea:focus {
+    border: 3px solid var(--primary-color);
+    background-color: #eee;
+}
+
+.form input[type="submit"]:hover {
+    background-color: var(--primary-color);
+}
+
+.form textarea {
+    display: block;
+    height: 88px;
+    width: 90%;
+    max-width: 300px;
+    margin-left: 0.5rem;
+    margin-bottom: 0.5rem;
+    background-color: #ddd;
+    border: none;
+    resize: none;
+}
+
+.form p {
+    padding-bottom: 0.5rem;
+}
+
+.form p span {
+    color: #a70808;
+}
+
+.form .req:before {
+    content: "*";
+    color: red;
+}
+
+.form fieldset {
+    border: 3px solid var(--primary-color-strong);
+    border-radius: 10px;
+    background-color: var(--background-color);
+    margin-bottom: 1rem;
+}
+
+.form legend {
+    text-align: center;
+    background-color: var(--primary-color);
+    padding: 0.5rem;
+    border: 3px solid var(--primary-color-strong);
+    border-radius: 30px;
+}
+
+
+/*Style for saved recipe in recommend.html*/
+.savedRecipe {
+    border: 1px solid #ddd;
+    width: 75%;
+    margin: 1rem auto;
+    padding: 1rem;
+}
+
+.savedRecipe h2 {
+    background-color: var(--background-color);
+    text-align: center;
+}
+
+.savedRecipe h3 {
+    text-align: center;
+}
+
+.savedRecipe p {
+    margin: 1rem;
+}

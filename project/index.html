@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carel's Mear Planner</title>
+    <title>Carel's Meal Planner</title>
 
     <meta name="author" content="Jorge Gabriel Mena Santes">
     <meta name="description"
@@ -23,9 +23,10 @@
 
     <!--Tags for Open Graph-->
     <meta property="og:title" content="Carel's Meal Planner">
-    <meta property="og:description" content="">
-    <meta property="og:image" content="">
-    <meta property="og:url" content="">
+    <meta property="og:description"
+        content="Welcome To Carels Meal Planner. You can find tons of recipes from diferent countries and categories. Try them all!">
+    <meta property="og:image" content="https://krel05.github.io/wdd231/project/images/hero-small.webp">
+    <meta property="og:url" content="https://krel05.github.io/wdd231/project/index.html">
 
     <!--Tag for icon-->
 
@@ -42,14 +43,14 @@
     <header>
         <img src="images/logo.svg" alt="Carel's Meal Planner logo" width="48" height="48">
         <span>Carel's Meal Planner</span>
-        <button id="nav-button" class="hamburger"></button>
+        <button id="nav-button" class="hamburger" aria-label="Menu Button"></button>
     </header>
 
     <nav>
         <ul>
             <li class="active"><a class="home" href="#">Home</a></li>
-            <li><a href="catalog.html">Catalog & Planner</a></li>
-            <li><a href="plan.html">Create Plan</a></li>
+            <li><a href="catalog.html">Recipes Catalog</a></li>
+            <li><a href="recommend.html">Recommend Recipe</a></li>
         </ul>
     </nav>
 </body>
@@ -62,12 +63,12 @@
             <img src="images/hero-small.webp" alt="Hero image small" width="400" height="1000">
         </picture>
         <h2>Welcome to Carel's Meal Planner</h2>
-        <button><a href="catalog.html">Quick Recipe!</a></button>
+        <button><a href="catalog.html">Go to Recipes!</a></button>
     </section>
     <section id="meals" class="meals">
         <h2>Recommended Meals</h2>
     </section>
-    <dialog id="fullDetails"></dialog>
+    <dialog id="fullDetails" class="fullDetails"></dialog>
 </main>
 
 <footer>
@@ -89,8 +90,6 @@
         <p>
             Recipes provided by
             <a href="https://themealdb.com" target="_blank" rel="noopener noreferrer">TheMealDB</a>
-            | Nutritional data from
-            <a href="https://usda.gov" target="_blank" rel="noopener noreferrer">USDA FoodData Central</a>
         </p>
     </div>
 </footer>

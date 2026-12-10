@@ -72,7 +72,44 @@
 
     footer {
         grid-column: span 2;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        text-align: center;
+    }
+
+    .hero button a {
+        font-size: 1.5rem;
+    }
+
+    .hero button:hover {
+        background-color: var(--background-color);
+    }
+
+    .meals {
         flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .meals>h2 {
+        flex: 0 0 100%;
+    }
+
+    .meals>div {
+        flex: 1;
+    }
+
+    .meals div {
+        align-items: center;
+    }
+
+    .recommend {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .recommend h2 {
+        grid-column: span 2;
     }
 
 }

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommend Recipe for Carel's Meal Planner</title>
+
+    <meta name="author" content="Jorge Gabriel Mena Santes">
+    <meta name="description"
+        content="Meal Planner for those who are looking for healthy recipes our want to keep in balance according to fit goals.">
+
+    <!--Links for styles-->
+    <link rel="stylesheet" href="styles/smaller.css">
+    <link rel="stylesheet" href="styles/wider.css">
+
+
+    <!--Tags for scripts-->
+    <script defer src="scripts/date.js"></script>
+    <script defer src="scripts/nav.js"></script>
+    <script defer src="scripts/load-recipe.js"></script>
+
+    <!--Tags for Open Graph-->
+    <meta property="og:title" content="Recommend your recipe | Carel's Meal Planner">
+    <meta property="og:description"
+        content="We have tons of recipes. But they are not enough. Please share with us your favorite recipe and we will store it. Don't be shy!">
+    <meta property="og:image" content="https://krel05.github.io/wdd231/project/images/hero-small.webp">
+    <meta property="og:url" content="https://krel05.github.io/wdd231/project/recommend.html">
+
+    <!--Tag for icon-->
+
+
+    <!--Tag for google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Carel's Meal Planner logo" width="48" height="48">
+        <span>Carel's Meal Planner</span>
+        <button id="nav-button" class="hamburger" aria-label="Menu Button"></button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a class="home" href="index.html">Home</a></li>
+            <li><a href="catalog.html">Recipes Catalog</a></li>
+            <li class="active"><a href="#">Recommend Recipe</a></li>
+        </ul>
+    </nav>
+</body>
+
+<main>
+    <h1>Recommend Your Recipe</h1>
+    <div class="recommend">
+        <form method="get" action="thanks.html" class="form">
+            <p>Required fields <span>*</span></p>
+            <fieldset>
+                <legend>Personal information</legend>
+                <label class="req">First Name: <input type="text" name="first" required autocomplete="given-name"
+                        title="First Name"></label>
+                <label class="req">Last Name: <input type="text" name="last" required autocomplete="family-name"
+                        title="Last Name"></label>
+                <label class="req">Email: <input type="email" name="email" required autocomplete="email"
+                        placeholder="example@mail.com" title="Email"></label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Recipe information</legend>
+                <label class="req">Recipe Name: <input type="text" name="recipe" required title="Recipe Name"
+                        placeholder="Air Fryer Egg Rolls"></label>
+                <label class="req">Ingredients: <textarea name="ingredients" required
+                        title="Ingredients"></textarea></label>
+                <label class="req">Instructions: <textarea name="instructions" required
+                        title="Instructions"></textarea></label>
+            </fieldset>
+            <input type="submit" value="Share">
+        </form>
+
+        <div id="savedRecipe" class="savedRecipe"></div>
+    </div>
+</main>
+
+<footer>
+    <div id="student" class="student">
+        <p>&copy; <span id="year"></span> | Jorge Gabriel Mena Santes | Mexico City, Mexico</p>
+        <p id="lm"></p>
+        <!--Video link-->
+        <a></a>
+    </div>
+    <div id="socials" class="social-media">
+        <a href="https://www.facebook.com/jorge.menasantes"><img src="images/facebook-logo.svg" alt="facebook profile"
+                width="48" height="48"></a>
+        <a href="https://github.com/Krel05"><img src="images/github-logo.svg" alt="github profile" width="48"
+                height="48"></a>
+        <a href="https://www.linkedin.com/in/jorgemena05"><img src="images/linkedin-logo.svg" alt="linkedIn profile"
+                width="48" height="48"></a>
+    </div>
+    <div id="attributions" class="attributions">
+        <p>
+            Recipes provided by
+            <a href="https://themealdb.com" target="_blank" rel="noopener noreferrer">TheMealDB</a>
+        </p>
+    </div>
+</footer>
+
+</body>
+
+</html>

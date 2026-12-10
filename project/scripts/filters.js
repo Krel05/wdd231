@@ -19,6 +19,7 @@ async function getCategories() {
 
 //Each category is added in a selec element
 function createFilters(categories) {
+    const label = document.createElement("label");
     const selection = document.createElement("select");
 
     for (let i = 0; i < categories.length; i++) {
@@ -26,7 +27,9 @@ function createFilters(categories) {
         option.textContent = categories[i].strCategory;
         selection.appendChild(option);
     }
-    filters.appendChild(selection);
+    label.textContent = "Categories"
+    label.appendChild(selection)
+    filters.appendChild(label);
 
     const selectButton = document.createElement("button");
     selectButton.textContent = "Select Category";
@@ -67,16 +70,25 @@ function createFilters(categories) {
                 document.getElementById("less").addEventListener("click", () => {
                     setNumberRecipes(10);
                     displayRecipes(selectedCategory);
+                    document.getElementById("less").classList.add("active");
+                    document.getElementById("more").classList.remove("active");
+                    document.getElementById("all").classList.remove("active");
                 });
 
                 document.getElementById("more").addEventListener("click", () => {
                     setNumberRecipes(50);
                     displayRecipes(selectedCategory);
+                    document.getElementById("more").classList.add("active");
+                    document.getElementById("all").classList.remove("active");
+                    document.getElementById("less").classList.remove("active");
                 });
 
                 document.getElementById("all").addEventListener("click", () => {
                     setNumberRecipes(150);
                     displayRecipes(selectedCategory);
+                    document.getElementById("all").classList.add("active");
+                    document.getElementById("less").classList.remove("active");
+                    document.getElementById("more").classList.remove("active");
                 });
 
             }
@@ -99,7 +111,7 @@ async function displayRecipes(selectedCategory) {
     const data = await connectAPI(url)
 
     const recipeSection = document.querySelector("#recipes");
-    recipeSection.innerHTML = "";
+    recipeSection.innerHTML = "<h2>Recipes</h2>";
 
     const n = getNumberRecipes();
     //Shows n number of recipes

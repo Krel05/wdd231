@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catalog Carel's Mear Planner</title>
+    <title>Catalog Carel's Meal Planner</title>
 
     <meta name="author" content="Jorge Gabriel Mena Santes">
     <meta name="description"
@@ -23,9 +23,10 @@
 
     <!--Tags for Open Graph-->
     <meta property="og:title" content="Catalog Carel's Meal Planner">
-    <meta property="og:description" content="">
-    <meta property="og:image" content="">
-    <meta property="og:url" content="">
+    <meta property="og:description"
+        content="This page is dedicated to show you different recipes from a chosen category. Just click in your favorite category and you will find tons of recipes. Look at them!">
+    <meta property="og:image" content="https://krel05.github.io/wdd231/project/images/hero-small.webp">
+    <meta property="og:url" content="https://krel05.github.io/wdd231/project/catalog.html">
 
     <!--Tag for icon-->
 
@@ -42,14 +43,14 @@
     <header>
         <img src="images/logo.svg" alt="Carel's Meal Planner logo" width="48" height="48">
         <span>Carel's Meal Planner</span>
-        <button id="nav-button" class="hamburger"></button>
+        <button id="nav-button" class="hamburger" aria-label="Menu Button"></button>
     </header>
 
     <nav>
         <ul>
             <li><a class="home" href="index.html">Home</a></li>
-            <li class="active"><a href="#">Catalog & Planner</a></li>
-            <li><a href="plan.html">Create Plan</a></li>
+            <li class="active"><a href="#">Recipe Catalog</a></li>
+            <li><a href="recommend.html">Recommend Recipe</a></li>
         </ul>
     </nav>
 </body>
@@ -57,8 +58,8 @@
 <main>
     <h1>Catalog</h1>
     <div id="filters" class="filters"></div>
-    <div id="recipes" class="recipes"></div>
-    <dialog id="fullDetails"></dialog>
+    <div id="recipes" class="meals"></div>
+    <dialog id="fullDetails" class="fullDetails"></dialog>
 </main>
 
 <footer>
@@ -80,8 +81,6 @@
         <p>
             Recipes provided by
             <a href="https://themealdb.com" target="_blank" rel="noopener noreferrer">TheMealDB</a>
-            | Nutritional data from
-            <a href="https://usda.gov" target="_blank" rel="noopener noreferrer">USDA FoodData Central</a>
         </p>
     </div>
 </footer>

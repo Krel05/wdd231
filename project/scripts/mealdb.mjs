@@ -91,8 +91,8 @@ export function displayMeals(meal, selector) {
 
     img.setAttribute("src", meal.strMealThumb);
     img.setAttribute("alt", "Meal image");
-    img.setAttribute("width", 100);
-    img.setAttribute("height", 50);
+    img.setAttribute("width", "100");
+    img.setAttribute("height", "50");
     img.setAttribute("loading", "lazy");
 
     country.textContent = `Country: ${meal.strCountry}`;
