@@ -333,3 +333,7 @@ nav.show li:hover {
 .savedRecipe p {
     margin: 1rem;
 }
+
+.video {
+    font-size: 3rem;
+}
